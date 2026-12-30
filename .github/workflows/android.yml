@@ -34,7 +34,7 @@ jobs:
           SDKMANAGER="$(command -v sdkmanager || find "$SDK_DIR/cmdline-tools" -maxdepth 3 -name sdkmanager -type f | sort -V | tail -1)"
           echo "using sdkmanager: $SDKMANAGER"
           yes | "$SDKMANAGER" --licenses > /dev/null || true
-          "$SDKMANAGER" "platforms;android-37" "build-tools;36.1.0"
+          "$SDKMANAGER" "platforms;android-37.0" "build-tools;36.1.0"
 
       - name: Build debug APK
         run: |
